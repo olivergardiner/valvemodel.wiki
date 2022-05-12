@@ -9,4 +9,5 @@ All models are derived from the abstract Model class (which is actually an exten
 Methods that are core and available to all models:
 
 getName() - returns the name of the model
+
 anodeVoltage(ia, vg1, vg2 = 0) - does a gradient based search using the current model parameters to find the anode voltage for a specified anode current and grid voltages 
