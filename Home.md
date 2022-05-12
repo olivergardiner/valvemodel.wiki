@@ -6,7 +6,7 @@ The *device* model library essentially performs two complementary functions:
 
 The fitting of measured devices to the models is accomplished using the Ceres Solver library using a least squares approach.
 
-All models are derived from the abstract [Model] class (which is actually an extension of [UIBridge][UIBridge] to handle the link to the QT UI elements but this keeps the QT code entirely separate from the modelling code), which defines a number of virtual methods that all models are required to implement as well as some core capabilities.
+All models are derived from the abstract [[Model]] class (which is actually an extension of [UIBridge] to handle the link to the QT UI elements but this keeps the QT code entirely separate from the modelling code), which defines a number of virtual methods that all models are required to implement as well as some core capabilities.
 
 The *circuit* model library uses the device models to simulate (and plot) common circuit topologies to facilitate the circuit design process with the characteristics of real devices.
 
